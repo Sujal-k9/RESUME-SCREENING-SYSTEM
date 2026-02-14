@@ -1,0 +1,16 @@
+pymupdf
+pytesseract
+pillow
+python-docx
+scikit-learn
+sqlalchemy
+psycopg2-binary
+uvicorn[standard]
+fastapi
+numpy<2
+
+transformers==4.41.2
+sentence-transformers==2.7.0
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2
